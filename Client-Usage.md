@@ -18,4 +18,4 @@ var newCustomField = new WrikeCustomField
 };
 newCustomField = await wrikeClient.CustomFields.CreateAsync(newCustomField);
 ```
-For more details on usage checkout the [Taviloglu.Wrike.ApiClient.Samples](Taviloglu.Wrike.ApiClient.Samples) project
+For more details on usage checkout the [Taviloglu.Wrike.ApiClient.Samples](https://github.com/staviloglu/Taviloglu.Wrike.ApiClient/tree/master/Taviloglu.Wrike.ApiClient.Samples) project
