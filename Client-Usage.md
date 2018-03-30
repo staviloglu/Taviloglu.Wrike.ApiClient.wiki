@@ -19,3 +19,5 @@ var newCustomField = new WrikeCustomField
 newCustomField = await wrikeClient.CustomFields.CreateAsync(newCustomField);
 ```
 For more details on usage checkout the [Taviloglu.Wrike.ApiClient.Samples](https://github.com/staviloglu/Taviloglu.Wrike.ApiClient/tree/master/Taviloglu.Wrike.ApiClient.Samples) project
+
+Also don't forget to check [Wrike API 3.0 Documentation](https://developers.wrike.com/documentation/api/overview)
