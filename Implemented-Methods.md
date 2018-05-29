@@ -1,4 +1,4 @@
-## 81% of the methods in [Wrike API 3.0 Documentation](https://developers.wrike.com/documentation/api/overview) is implemented in client
+## 84% of the methods in [Wrike API 3.0 Documentation](https://developers.wrike.com/documentation/api/overview) is implemented in client
 
 <table>
 <thead><tr class="tableizer-firstrow"><th>Mehod</th><th>IsImplemented</th><th>Group</th></tr></thead>
@@ -42,8 +42,8 @@
  <tr><td>[GET] /folders/{folderId},{folderId},... - up to 100 IDs</td><td>1</td></tr>
  <tr><td>[POST] /folders/{folderId}/folders</td><td>1</td></tr>
  <tr><td>[POST] /copy_folder/{folderId}</td><td>&nbsp;</td></tr>
- <tr><td>[PUT] /folders/{folderId}</td><td>&nbsp;</td></tr>
- <tr><td>[DELETE] /folders/{folderId}</td><td>&nbsp;</td></tr>
+ <tr><td>[PUT] /folders/{folderId}</td><td>1</td></tr>
+ <tr><td>[DELETE] /folders/{folderId}</td><td>1</td></tr>
  
  <tr><td>[GET] /tasks</td><td>1</td><td rowspan="7">Tasks</td></tr>
  <tr><td>[GET] /accounts/{accountId}/tasks</td><td>1</td></tr>
